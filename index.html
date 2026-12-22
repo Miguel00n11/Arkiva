@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arkiva, el explorador de archivos con pestañas para Windows</title>
+<meta name="description" content="Pestañas, dos paneles, etiquetas de color, .zip y .rar, y un mapa de lo que ocupa tu disco. Gratis, en español, para Windows 10 y 11.">
+<meta name="theme-color" content="#161a18">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Inter;src:url(Inter-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(Inter-SemiBold.ttf);font-weight:600;font-display:swap}
+:root{--fondo:#161a18;--panel:#212624;--linea:#343b37;--texto:#eef3f0;--tenue:#a4b0a9;--verde:#4fc987}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--texto);font:400 17px/1.6 Inter,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--verde);outline-offset:3px;border-radius:6px}
+.ancho{max-width:1080px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{display:flex;align-items:center;gap:10px;padding-top:22px;padding-bottom:22px}
+header img{width:30px;height:30px}
+header b{font-weight:600;font-size:18px}
+header span{color:var(--tenue);font-size:14px}
+h1,h2,h3{font-weight:600;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,60px);max-width:15ch}
+h2{font-size:clamp(26px,3.6vw,36px)}
+.inicio{padding-top:52px;padding-bottom:48px}
+.inicio p{color:var(--tenue);font-size:19px;max-width:54ch;margin:20px 0 30px}
+.boton{display:inline-block;background:var(--verde);color:#0c1a12;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:10px}
+.boton:hover{background:#6bd99c}
+.dato{display:block;color:var(--tenue);font-size:14px;margin-top:14px}
+.dato a{color:var(--texto)}
+img{max-width:100%;height:auto;display:block}
+.marco{border:1px solid var(--linea);border-radius:12px;overflow:hidden}
+.fila{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center;padding:68px 0;border-top:1px solid var(--linea)}
+.fila p{color:var(--tenue);margin-top:14px;max-width:44ch}
+.fila .menu{width:270px;justify-self:center}
+.primera{margin-top:72px}
+.mas{border-top:1px solid var(--linea);padding:68px 0}
+.mas dl{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px;margin-top:32px}
+dt{font-weight:600}
+dd{margin:4px 0 0;color:var(--tenue);font-size:16px}
+.instalar{background:var(--panel);padding:68px 0}
+.instalar ol{padding-left:22px;margin:24px 0 32px;max-width:62ch}
+.instalar li{margin-bottom:12px;padding-left:6px}
+.instalar li::marker{color:var(--verde);font-weight:600}
+.nota{color:var(--tenue);font-size:15px;max-width:62ch;margin-bottom:28px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;padding-top:34px;padding-bottom:44px;color:var(--tenue);font-size:15px}
+footer b{color:var(--texto);font-weight:600}
+@media(max-width:800px){.fila{grid-template-columns:1fr;gap:28px;padding:48px 0}.mas dl{grid-template-columns:1fr;gap:22px}.inicio{padding-top:28px}.primera{margin-top:52px}.mas,.instalar{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.fila .marco{width:100%}
+</style>
+</head>
+<body>
+<header class="ancho"><img src="img/logo.png" alt=""><b>Arkiva</b><span>de Forta Studio</span></header>
+<main>
+<section class="ancho inicio">
+  <h1>Tus carpetas, en pestañas y en orden</h1>
+  <p>Arkiva es un explorador de archivos para Windows. Abre varias carpetas en una sola ventana, márcalas con colores y encuentra lo que buscas sin perderte.</p>
+  <a class="boton" href="https://github.com/Miguel00n11/Arkiva/releases/latest/download/Arkiva-Instalador.exe">Descargar gratis para Windows</a>
+  <span class="dato">Windows 10 y 11 de 64 bits. Pesa 70 MB. <a href="#instalar">Cómo se instala</a></span>
+</section>
+<div class="ancho"><img class="marco" src="img/ventana.webp" width="1240" height="780" alt="Ventana de Arkiva con las carpetas del equipo y el espacio libre de cada disco"></div>
+<div class="ancho">
+  <section class="fila primera">
+    <div><h2>Marca lo importante con un color</h2><p>Ponle etiquetas a cualquier archivo o carpeta. Un clic en la etiqueta reúne todo lo que la tiene, esté donde esté.</p></div>
+    <img class="marco" src="img/etiquetas.webp" width="532" height="190" loading="lazy" alt="Lista de archivos con puntos rojos y verdes junto al nombre">
+  </section>
+  <section class="fila">
+    <div><h2>Descubre qué llena tu disco</h2><p>Mide una carpeta o el disco entero y mira qué pesa más, de mayor a menor. Entra en cada carpeta o mándala a la papelera desde ahí.</p></div>
+    <img class="marco" src="img/espacio.webp" width="704" height="200" loading="lazy" alt="Carpetas ordenadas por tamaño, con una barra cada una">
+  </section>
+  <section class="fila">
+    <div><h2>Abre .zip y .rar sin otro programa</h2><p>Doble clic y ves lo de dentro, como en cualquier carpeta. Saca todo, o solo el archivo que necesitas.</p></div>
+    <img class="menu" src="img/zip.webp" width="375" height="708" loading="lazy" alt="Menú con las opciones Extraer en Fotos de la obra y Extraer aquí">
+  </section>
+  <section class="mas">
+    <h2>Y también</h2>
+    <dl>
+      <div><dt>Dos carpetas a la vez</dt><dd>Lado a lado, para copiar o mover entre ellas.</dd></div>
+      <div><dt>Busca dentro de tus documentos</dt><dd>Word, PDF, Excel y textos.</dd></div>
+      <div><dt>Carpetas inteligentes</dt><dd>Búsquedas guardadas que se actualizan solas.</dd></div>
+      <div><dt>Comentarios en carpetas</dt><dd>Los ve tu equipo si comparten por OneDrive, Google Drive o red.</dd></div>
+      <div><dt>Vista previa</dt><dd>Mira imágenes y documentos sin abrirlos.</dd></div>
+      <div><dt>Tus archivos no salen de tu equipo</dt><dd>Arkiva no los sube a ningún servidor ni te pide registrarte.</dd></div>
+    </dl>
+  </section>
+</div>
+<section class="instalar" id="instalar"><div class="ancho">
+  <h2>Cómo se instala</h2>
+  <ol>
+    <li>Descarga el instalador y ábrelo.</li>
+    <li>Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</li>
+    <li>Pulsa <b>Instalar</b>. Queda un acceso directo en tu escritorio.</li>
+  </ol>
+  <p class="nota">Ese aviso sale porque el instalador todavía no tiene firma digital. Descárgalo siempre desde esta página.</p>
+  <a class="boton" href="https://github.com/Miguel00n11/Arkiva/releases/latest/download/Arkiva-Instalador.exe">Descargar gratis para Windows</a>
+</div></section>
+</main>
+<footer class="ancho"><span><b>Arkiva, de Forta Studio.</b> Creado por Miguel Rodríguez.</span><span>Arkiva Lite es gratis. Algunas funciones futuras podrían ser de pago.</span></footer>
+</body>
+</html>
