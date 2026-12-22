@@ -41,6 +41,8 @@ img{max-width:100%;height:auto;display:block}
 .mundo b{color:var(--texto);font-weight:600}
 .mundo figure{margin-top:32px}
 .mundo figcaption{color:var(--tenue);font-size:16px;margin-top:14px;max-width:62ch}
+.textos{margin-top:24px}
+.textos p{color:var(--tenue);font-size:16px}
 .par{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
 .mas{border-top:1px solid var(--linea);padding:68px 0}
 .mas dl{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px;margin-top:32px}
@@ -54,7 +56,7 @@ dd{margin:4px 0 0;color:var(--tenue);font-size:16px}
 .nota{color:var(--tenue);font-size:15px;max-width:62ch;margin-bottom:28px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;padding-top:34px;padding-bottom:44px;color:var(--tenue);font-size:15px}
 footer b{color:var(--texto);font-weight:600}
-@media(max-width:800px){.fila{grid-template-columns:1fr;gap:28px;padding:48px 0}.mas dl{grid-template-columns:1fr;gap:22px}.inicio{padding-top:28px}.primera{margin-top:52px}.mas,.mundo,.instalar{padding:48px 0}.par{grid-template-columns:1fr}}
+@media(max-width:800px){.fila{grid-template-columns:1fr;gap:28px;padding:48px 0}.mas dl{grid-template-columns:1fr;gap:22px}.inicio{padding-top:28px}.primera{margin-top:52px}.mas,.mundo,.instalar{padding:48px 0}.par{grid-template-columns:1fr}.textos{gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .fila .marco{width:100%}
 </style>
@@ -81,6 +83,16 @@ footer b{color:var(--texto);font-weight:600}
   <section class="fila">
     <div><h2>Abre .zip y .rar sin otro programa</h2><p>Doble clic y ves lo de dentro, como en cualquier carpeta. Saca todo, o solo el archivo que necesitas.</p></div>
     <img class="menu" src="img/zip.webp" width="375" height="708" loading="lazy" alt="Menú con las opciones Extraer en Fotos de la obra y Extraer aquí">
+  </section>
+  <section class="mundo" id="mensajes">
+    <h2>WhatsApp y tu correo, junto a tus archivos</h2>
+    <p>Abre <b>WhatsApp</b>, <b>Gmail</b> y <b>Outlook</b> a un lado de tus carpetas, sin cambiar de ventana. Se muestra y se oculta con <b>F10</b>.</p>
+    <figure><img class="marco" src="img/mensajes.webp" width="1240" height="780" loading="lazy" alt="Una conversación de WhatsApp a la izquierda y los archivos de una carpeta a la derecha">
+      <figcaption>Conversación de ejemplo.</figcaption></figure>
+    <div class="par textos">
+      <p><b>Arrastra y envía.</b> Lleva un archivo de tu carpeta a la conversación o al correo que estás escribiendo.</p>
+      <p><b>Tus mensajes son tuyos.</b> Entras con tu cuenta en las páginas oficiales. Arkiva no lee tus mensajes ni tus contraseñas.</p>
+    </div>
   </section>
   <section class="mundo" id="3d">
     <h2>Un mundo 3D para tus carpetas</h2>
@@ -117,6 +129,6 @@ footer b{color:var(--texto);font-weight:600}
   <a class="boton" href="https://github.com/Miguel00n11/Arkiva/releases/latest/download/Arkiva-Instalador.exe">Descargar gratis para Windows</a>
 </div></section>
 </main>
-<footer class="ancho"><span><b>Arkiva.</b> Creado por Miguel Rodríguez.</span><span>Arkiva Lite es gratis. Algunas funciones futuras podrían ser de pago.</span></footer>
+<footer class="ancho"><span><b>Arkiva.</b> Creado por Miguel Rodríguez.</span><span>Arkiva Lite es gratis. Algunas funciones futuras podrían ser de pago.</span><span>WhatsApp, Gmail y Outlook son marcas de sus dueños. Arkiva no está afiliada a ellos.</span></footer>
 </body>
 </html>
