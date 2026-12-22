@@ -36,6 +36,12 @@ img{max-width:100%;height:auto;display:block}
 .fila p{color:var(--tenue);margin-top:14px;max-width:44ch}
 .fila .menu{width:270px;justify-self:center}
 .primera{margin-top:72px}
+.mundo{border-top:1px solid var(--linea);padding:68px 0}
+.mundo>p{color:var(--tenue);margin-top:14px;max-width:62ch}
+.mundo b{color:var(--texto);font-weight:600}
+.mundo figure{margin-top:32px}
+.mundo figcaption{color:var(--tenue);font-size:16px;margin-top:14px;max-width:62ch}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
 .mas{border-top:1px solid var(--linea);padding:68px 0}
 .mas dl{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px;margin-top:32px}
 dt{font-weight:600}
@@ -48,7 +54,7 @@ dd{margin:4px 0 0;color:var(--tenue);font-size:16px}
 .nota{color:var(--tenue);font-size:15px;max-width:62ch;margin-bottom:28px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;padding-top:34px;padding-bottom:44px;color:var(--tenue);font-size:15px}
 footer b{color:var(--texto);font-weight:600}
-@media(max-width:800px){.fila{grid-template-columns:1fr;gap:28px;padding:48px 0}.mas dl{grid-template-columns:1fr;gap:22px}.inicio{padding-top:28px}.primera{margin-top:52px}.mas,.instalar{padding:48px 0}}
+@media(max-width:800px){.fila{grid-template-columns:1fr;gap:28px;padding:48px 0}.mas dl{grid-template-columns:1fr;gap:22px}.inicio{padding-top:28px}.primera{margin-top:52px}.mas,.mundo,.instalar{padding:48px 0}.par{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .fila .marco{width:100%}
 </style>
@@ -75,6 +81,18 @@ footer b{color:var(--texto);font-weight:600}
   <section class="fila">
     <div><h2>Abre .zip y .rar sin otro programa</h2><p>Doble clic y ves lo de dentro, como en cualquier carpeta. Saca todo, o solo el archivo que necesitas.</p></div>
     <img class="menu" src="img/zip.webp" width="375" height="708" loading="lazy" alt="Menú con las opciones Extraer en Fotos de la obra y Extraer aquí">
+  </section>
+  <section class="mundo" id="3d">
+    <h2>Un mundo 3D para tus carpetas</h2>
+    <p>Pon las que más usas en un lugar que puedes recorrer, y recuerda dónde está cada una como en un escritorio de verdad. Entras y sales con <b>F9</b>.</p>
+    <figure><img class="marco" src="img/3d-abrir.webp" width="1240" height="780" loading="lazy" alt="Terraza en 3D con una carpeta abierta y sus archivos alrededor">
+      <figcaption><b>Ábrelas ahí mismo.</b> Un clic en la carpeta muestra sus archivos alrededor, sin salir del mundo.</figcaption></figure>
+    <div class="par">
+      <figure><img class="marco" src="img/3d-terraza.webp" width="1240" height="780" loading="lazy" alt="Cinco carpetas de colores repartidas en una terraza al atardecer">
+        <figcaption><b>Acomódalas a tu gusto.</b> Arrastra cada carpeta a donde quieras. Tus archivos no cambian de lugar en el disco.</figcaption></figure>
+      <figure><img class="marco" src="img/3d-estacion.webp" width="1240" height="780" loading="lazy" alt="Las mismas carpetas en una estación espacial">
+        <figcaption><b>Cambia de espacio.</b> Terraza al atardecer, entre nubes o en una estación espacial. También puedes buscar, y la vista te lleva hasta la carpeta.</figcaption></figure>
+    </div>
   </section>
   <section class="mas">
     <h2>Y también</h2>
